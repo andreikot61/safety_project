@@ -1,0 +1,10 @@
+names:
+  0: person
+  1: helmet
+  2: vest
+  3: no_helmet
+  4: no_vest
+path: /kaggle/input/datasets/andreikotelevskii/construction-ppe
+test: images/test
+train: images/train
+val: images/val
