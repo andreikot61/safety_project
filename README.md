@@ -41,4 +41,4 @@ flowchart TD
 
 ## Пример результата
 
-![Результат анализа видео: рамки, ID и состояния защиты](annotated_example.jpg)
+![Результат анализа видео: рамки, ID и состояния защиты](assets/annotated_example.jpeg)
