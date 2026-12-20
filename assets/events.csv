@@ -1,0 +1,2 @@
+﻿event_id,source,person_id,violation_type,start_time,confirmed_time,end_time,close_reason,evidence_path
+1,test_2.mp4,2,без жилета,0.0,2.0,8.2,конец видео или траектории,evidence/event_0001.jpg
